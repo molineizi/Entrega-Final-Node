@@ -1,17 +1,23 @@
-Pre-entrega CURSO NODE - Gestión de Productos con FakeStore API. Juan Molinari
+Entrega FINAL - Curso Node.js | Gestion de Productos con Firebase
 
 Descripción:
-Este proyecto es una herramienta de línea de comandos (CLI) para gestionar productos utilizando la FakeStore API.
-Permite consultar, crear y eliminar productos desde la terminal mediante comandos.
+Este proyecto implementa una API RESTful para gestionar productos, con:
+
+- Integración con Firebase Firestore para persistencia de datos.
+- Autenticación de usuarios mediante JWT.
+- Middleware de protección de rutas.
+- Manejo de errores y validaciones.
 
 Requisitos:
-Node.js versión 18 o superior (para soporte nativo de fetch).
-Conexión a internet para acceder a la FakeStore API.
 
-Cómo usar
-Ejecutar comandos con npm (EJEMPLOS):
+- Node.js versión 18 o superior (para soporte nativo de fetch).
+- Cuenta de Firebase vinculada para el FireStore
+- Claves de configuración definidas en tu archivo .env (ver .env.example).
 
-- npm run start GET products # Obtener todos los productos
-- npm run start GET products/ # Obtener un producto por ID
-- npm run start POST products <title> # Crear un nuevo producto
-- npm run start DELETE products/ # Eliminar un producto por ID
+Cómo usar:
+
+1. Clonar el repositorio: https://github.com/molineizi/Entrega-Final-Node
+
+2. Instalar dependencias: npm install
+
+3. Correr el proyeto: npm run start o npm run dev para desarrollo.
